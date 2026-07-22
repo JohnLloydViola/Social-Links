@@ -1,16 +1,16 @@
-#React + Vite Project
+# React + Vite Project
 A React application built with Vite.
 
-##Prerequisites
+## Prerequisites
 Before getting started, make sure you have Node.js installed on your computer.
 
-##Installation
+## Installation
 Install the project dependencies:
 ```bash
 npm install
 ```
 
-##Run the Development Server
+## Run the Development Server
 Start the development server:
 ```bash
 npm run dev
