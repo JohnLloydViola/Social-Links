@@ -1,10 +1,9 @@
-
+import QrCodeComponent  from './Components/QrCodeComponent';
 
 function App() {
   return(
-    <p>hi</p>
-  );
-
+  <QrCodeComponent />
+  )
 }
 
 export default App;

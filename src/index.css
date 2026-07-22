@@ -3,9 +3,16 @@
   padding:0;
   box-sizing: border-box;
 }
+:root {
+  --slate-900: hsl(218, 44%, 22%);
+  --slate-500: hsl(216, 15%, 48%);
+  --slate-300: hsl(212, 45%, 89%);
+  --white: hsl(0, 0%, 100%);
+}
 
 body {
   font-family:'Outfit', sans-serif;
+  background-color:var(--slate-300);
 }
 
 @font-face {
