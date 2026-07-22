@@ -1,0 +1,14 @@
+* {
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family:'Outfit', sans-serif;
+}
+
+@font-face {
+  src: url('./assets/font/Outfit/static/Outfit-Regular.ttf');
+  font-family: 'Outfit';
+}
